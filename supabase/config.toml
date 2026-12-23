@@ -1,0 +1,5 @@
+
+project_id = "vyro-ai"
+
+[functions.vyro-api]
+verify_jwt = true
