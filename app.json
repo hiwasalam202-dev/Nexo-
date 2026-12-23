@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "VYRO AI",
+    "slug": "vyro-ai",
+    "scheme": "vyroai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", ["expo-image-picker", {"photosPermission":"VYRO uses your photos as creative references."}]],
+    "experiments": {"typedRoutes": true},
+    "web": {"bundler":"metro", "output":"static"},
+    "ios": {"supportsTablet": true, "bundleIdentifier":"com.vyroai.studio"},
+    "android": {"package":"com.vyroai.studio"}
+  }
+}
