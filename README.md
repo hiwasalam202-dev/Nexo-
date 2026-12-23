@@ -29,8 +29,8 @@ The app code and open-source framework are free. Supabase and model providers ha
 Copy `.env.example` to `.env` and fill in:
 
 ```env
-EXPO_PUBLIC_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
-EXPO_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
+EXPO_PUBLIC_SUPABASE_URL=https://iiwpfzwynhpisqtlflqd.supabase.co/rest/v1/ 
+EXPO_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_AjND468nxLQ6CzrSge9xFA_geBx3yg8
 ```
 
 The `EXPO_PUBLIC_` values are public client configuration, not secrets. Never put a service-role key, Gemini key or fal key in this file or in client-side code.
